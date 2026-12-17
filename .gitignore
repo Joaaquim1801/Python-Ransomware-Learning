@@ -7,6 +7,7 @@ __pycache__/
 *.pyc
 
 # Variáveis de ambiente (senhas, chaves de API)
+chaves.key
 .env
 
 # Configurações de editor/sistema
